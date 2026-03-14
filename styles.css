@@ -1,0 +1,39 @@
+/* Требование 1: Четко различимый шрифт */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.readonly-value {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Требование 2: Цветовое кодирование для выделения важной информации */
+.debt-high {
+    color: #dc3545; /* Красный для долгов или критических остатков */
+}
+
+.credit-ok {
+    color: #198754; /* Зеленый для нормального состояния */
+}
+
+.card-header.bg-success {
+    background-color: #28a745 !important;
+}
+
+#dispComment {
+    min-height: 60px;
+    font-style: italic;
+    color: #495057;
+}
+
+/* Требование 3: Рациональное размещение - отступы и тени */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+.shadow-sm {
+    box-shadow: 0 .125rem .25rem rgba(0,0,0,.075)!important;
+}
